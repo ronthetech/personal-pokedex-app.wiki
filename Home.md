@@ -6,6 +6,7 @@
 
 Simply click the next button to view more entries, or the back button to return to previous pages.
 Users can also select a specific entry and receive an entry page with stats and details.
+![Pokedex Sample Entry](https://user-images.githubusercontent.com/105710107/177704850-069cd132-fbaa-44a9-b2ee-c445b5ccab76.png)
 
 ### I will be working to add more features over time!
 
